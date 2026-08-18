@@ -1,3 +1,5 @@
+
+
 # Setting up a Nexus3 Lab Server
 This repo shows how to set up a nexus server for use in your home lab.
 
@@ -145,7 +147,7 @@ docker login localhost:8083
 You can then provide user credentials (eg. - the admin user will work).
 
 #### Tagging private images
-When you build a docker impage you'd like to push to the private registry, be sure to prefix the image name with the registry url.
+When you build a docker image you'd like to push to the private registry, be sure to prefix the image name with the registry url.
 
 Example:
 
